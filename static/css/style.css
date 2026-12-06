@@ -1,0 +1,153 @@
+/* Burgundy theme */
+body {
+    background-color: #F7F1EC; /* Ivory */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #3A2A2D;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+header {
+    padding: 28px 16px 44px;
+    background: linear-gradient(135deg, #4A0E1C, #7B1E34); /* Burgundy */
+    color: #F7F1EC;
+    border-bottom: 4px solid #C9A56A; /* Gold */
+    border-radius: 0 0 50% 50% / 0 0 28px 28px; /* curved bottom */
+}
+
+header img {
+    width: 80px;
+    height: auto; /* Maintain aspect ratio */
+}
+
+header h1 {
+    margin: 10px 0 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    width: fit-content;
+    max-width: 90%;
+    margin: -22px auto 0;
+    position: relative;
+    padding: 8px 14px;
+    background-color: #5C1226;
+    border: 1px solid #C9A56A;
+    border-radius: 999px; /* pill shape */
+    box-shadow: 0 6px 16px rgba(74, 14, 28, 0.25);
+}
+
+nav a {
+    color: #F3E3C3;
+    text-decoration: none;
+    padding: 4px 14px;
+    border-radius: 999px;
+}
+
+/* Snippet 16: hover effect */
+nav a:hover {
+    text-decoration: underline;
+    color: #FFD27F;
+}
+
+main {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 640px;
+    margin: 32px auto;
+    padding: 28px 32px;
+    background: #FFFFFF;
+    border: 1px solid #E5D5C5;
+    border-top: 6px solid #7B1E34;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(74, 14, 28, 0.10);
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: normal;
+    color: #6B1A2E;
+}
+
+.greeting {
+    display: inline-block;
+    margin: 0;
+    padding: 6px 20px;
+    background: #F6E9E0;
+    color: #6B1A2E;
+    border: 1px solid #C9A56A;
+    border-radius: 999px;
+}
+
+/* Snippet 20: form spacing */
+form div {
+    margin-bottom: 10px;
+}
+
+input {
+    font: inherit;
+    padding: 8px 14px;
+    margin: 4px;
+    max-width: 90%;
+    border: 1px solid #CDB7A5;
+    border-radius: 999px;
+}
+
+input:focus {
+    outline: 2px solid #C9A56A;
+}
+
+button,
+input[type="submit"],
+.btn.btn-primary {
+    font: inherit;
+    background-color: #7B1E34;
+    color: #FFF8F0;
+    border: none;
+    border-radius: 999px;
+    padding: 9px 26px;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.btn.btn-primary:hover {
+    background-color: #4A0E1C;
+    color: #FFD27F;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 8px;
+    padding: 10px 16px;
+    background: #FBF6F1;
+    border: 1px solid #E5D5C5;
+    border-radius: 12px;
+}
+
+li a {
+    color: #9B1C31;
+}
+
+footer {
+    margin-top: auto;
+    background: #4A0E1C;
+    color: #F3E3C3;
+    font-size: 0.9rem;
+}
